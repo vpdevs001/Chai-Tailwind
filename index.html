@@ -4,50 +4,296 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Ved's ChaiTailwind</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:wght@400;500&family=Playfair+Display:wght@700&family=Poppins:wght@400;600&family=Outfit:wght@400;700&display=swap" rel="stylesheet" />
   </head>
-  <body class="chai-m-0 chai-p-0">
-    <div
-      class="chai-flex chai-items-center chai-justify-center chai-h-screen chai-bg-gray"
-    >
-      <div
-        class="chai-bg-black chai-p-4 chai-rounded-lg chai-shadow-lg chai-border"
-      >
-        <h1
-          class="chai-text-lg chai-font-bold chai-color-white chai-uppercase chai-text-center"
-        >
-          ☕ Ved's ChaiTailwind
-        </h1>
+  <body class="chai-bg-darkgray chai-font-sans chai-color-white chai-m-0 chai-p-0">
 
-        <p class="chai-text-sm chai-color-gray chai-text-center chai-m-2">
-          Ek chhota sa CSS framework — sirf ek script.js se
-        </p>
+    <nav class="chai-flex chai-items-center chai-justify-between chai-px-4 chai-py-2 chai-bg-black chai-border chai-border-gray">
 
-        <div class="chai-flex chai-flex-row chai-gap-2 chai-m-2">
-          <div
-            class="chai-bg-red chai-p-2 chai-rounded-md chai-color-white chai-text-sm chai-text-center chai-w-full"
-          >
-            Red
-          </div>
-          <div
-            class="chai-bg-blue chai-p-2 chai-rounded-md chai-color-white chai-text-sm chai-text-center chai-w-full"
-          >
-            Blue
-          </div>
-          <div
-            class="chai-bg-green chai-p-2 chai-rounded-md chai-color-white chai-text-sm chai-text-center chai-w-full"
-          >
-            Green
-          </div>
+      <div class="chai-flex chai-items-center chai-gap-2">
+        <span class="chai-text-lg">☕</span>
+        <span class="chai-font-extrabold chai-text-md chai-color-white chai-font-syne chai-tracking-tight">
+          chai<span class="chai-color-yellow">tailwind</span>
+        </span>
+      </div>
+
+      <div class="chai-flex chai-gap-2 chai-items-center">
+        <span class="chai-text-sm chai-color-muted chai-uppercase chai-tracking-wide chai-cursor-pointer">About</span>
+        <span class="chai-text-sm chai-color-muted chai-uppercase chai-tracking-wide chai-cursor-pointer">Classes</span>
+        <span class="chai-text-sm chai-color-muted chai-uppercase chai-tracking-wide chai-cursor-pointer">Usage</span>
+        <span class="chai-bg-yellow chai-color-black chai-px-2 chai-py-1 chai-rounded-md chai-text-sm chai-font-bold chai-cursor-pointer chai-uppercase chai-tracking-wide">
+          Get Started
+        </span>
+      </div>
+
+    </nav>
+
+    <div class="chai-flex chai-flex-col chai-items-center chai-text-center chai-p-6">
+
+      <span class="chai-border chai-border-yellow chai-color-yellow chai-text-xs chai-uppercase chai-tracking-wider chai-px-2 chai-py-1 chai-rounded-full chai-mb-2">
+        ☕ Open Source · Made by Ved
+      </span>
+
+      <h1 class="chai-font-syne chai-font-extrabold chai-text-3xl chai-color-white chai-leading-tight chai-tracking-tight chai-mb-1">
+        CSS Utility Classes,
+      </h1>
+      <h1 class="chai-font-syne chai-font-extrabold chai-text-3xl chai-color-yellow chai-leading-tight chai-tracking-tight chai-mb-2">
+        Apne Andaz Mein.
+      </h1>
+
+      <p class="chai-text-md chai-color-muted chai-leading-loose chai-mb-2 chai-font-mono">
+        Sirf ek
+        <span class="chai-color-yellow chai-bg-black chai-px-1 chai-py-1 chai-rounded-sm chai-font-mono">script.js</span>
+        — koi npm nahi, koi build tool nahi, zero dependencies.
+      </p>
+
+      <div class="chai-flex chai-gap-2 chai-mb-4">
+        <span class="chai-bg-yellow chai-color-black chai-px-4 chai-py-2 chai-rounded-md chai-font-bold chai-text-sm chai-uppercase chai-tracking-wide chai-cursor-pointer">
+          Docs Dekho →
+        </span>
+        <span class="chai-border chai-border-gray chai-color-muted chai-px-4 chai-py-2 chai-rounded-md chai-text-sm chai-uppercase chai-tracking-wide chai-cursor-pointer">
+          GitHub ↗
+        </span>
+      </div>
+
+      <div class="chai-flex chai-gap-4 chai-border chai-border-gray chai-rounded-xl chai-px-4 chai-py-2">
+
+        <div class="chai-flex chai-flex-col chai-items-center chai-px-2">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-yellow chai-font-syne">140</span>
+          <span class="chai-text-xs chai-color-muted chai-uppercase chai-tracking-wide">Classes</span>
         </div>
 
-        <button
-          class="chai-bg-yellow chai-color-black chai-font-bold chai-p-2 chai-rounded-full chai-cursor-pointer chai-w-full chai-uppercase chai-text-sm"
-        >
-          Chai Piyo ☕
-        </button>
+        <span class="chai-border chai-border-gray"></span>
+
+        <div class="chai-flex chai-flex-col chai-items-center chai-px-2">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-white chai-font-syne">1</span>
+          <span class="chai-text-xs chai-color-muted chai-uppercase chai-tracking-wide">JS File</span>
+        </div>
+
+        <span class="chai-border chai-border-gray"></span>
+
+        <div class="chai-flex chai-flex-col chai-items-center chai-px-2">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-white chai-font-syne">0</span>
+          <span class="chai-text-xs chai-color-muted chai-uppercase chai-tracking-wide">Dependencies</span>
+        </div>
+
+        <span class="chai-border chai-border-gray"></span>
+
+        <div class="chai-flex chai-flex-col chai-items-center chai-px-2">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-white chai-font-syne">∞</span>
+          <span class="chai-text-xs chai-color-muted chai-uppercase chai-tracking-wide">Chai Cups</span>
+        </div>
+
       </div>
+
+    </div>
+
+    <div class="chai-px-4 chai-py-4">
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-yellow chai-text-center chai-mb-1">How it works</p>
+      <h2 class="chai-font-syne chai-font-extrabold chai-text-xl chai-color-white chai-text-center chai-mb-2 chai-leading-tight">
+        Teen Steps, Kaam Shuru
+      </h2>
+
+      <div class="chai-flex chai-gap-2 chai-justify-center">
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-yellow chai-font-syne chai-opacity-50">01</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">📄 Script Add Karo</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose chai-font-mono">
+            Apni HTML ke end mein bas ek script tag lagao.
+          </p>
+          <span class="chai-bg-darkgray chai-color-green chai-text-xs chai-font-mono chai-px-1 chai-py-1 chai-rounded-sm">
+            &lt;script src="script.js"&gt;&lt;/script&gt;
+          </span>
+        </div>
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-yellow chai-font-syne chai-opacity-50">02</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">🏷️ Classes Lagao</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose chai-font-mono">
+            Kisi bhi element pe chai-* classes use karo.
+          </p>
+          <span class="chai-bg-darkgray chai-color-blue chai-text-xs chai-font-mono chai-px-1 chai-py-1 chai-rounded-sm">
+            class="chai-flex chai-bg-blue chai-p-2"
+          </span>
+        </div>
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-font-extrabold chai-text-2xl chai-color-yellow chai-font-syne chai-opacity-50">03</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">✅ Ho Gaya!</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose chai-font-mono">
+            Script DOM scan karta hai, styles khud lag jaate hain.
+          </p>
+          <span class="chai-bg-darkgray chai-color-green chai-text-xs chai-font-mono chai-px-1 chai-py-1 chai-rounded-sm">
+            styles automatically apply ✓
+          </span>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="chai-px-4 chai-py-4">
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-yellow chai-text-center chai-mb-1">Classes</p>
+      <h2 class="chai-font-syne chai-font-extrabold chai-text-xl chai-color-white chai-text-center chai-mb-2 chai-leading-tight">
+        Kuch Example Classes
+      </h2>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Background Colors</p>
+      <div class="chai-flex chai-gap-1 chai-flex-wrap chai-mb-2">
+        <span class="chai-bg-red chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-red</span>
+        <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-blue</span>
+        <span class="chai-bg-green chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-green</span>
+        <span class="chai-bg-yellow chai-color-black chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-yellow</span>
+        <span class="chai-bg-orange chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-orange</span>
+        <span class="chai-bg-pink chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-pink</span>
+        <span class="chai-bg-purple chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-purple</span>
+        <span class="chai-bg-gray chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-gray</span>
+        <span class="chai-bg-darkgray chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono chai-border chai-border-gray">chai-bg-darkgray</span>
+        <span class="chai-bg-lightgray chai-color-black chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-font-mono">chai-bg-lightgray</span>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Text Colors</p>
+      <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-2 chai-mb-2 chai-flex chai-gap-2 chai-flex-wrap">
+        <span class="chai-color-red chai-text-md chai-font-bold">red</span>
+        <span class="chai-color-blue chai-text-md chai-font-bold">blue</span>
+        <span class="chai-color-green chai-text-md chai-font-bold">green</span>
+        <span class="chai-color-yellow chai-text-md chai-font-bold">yellow</span>
+        <span class="chai-color-orange chai-text-md chai-font-bold">orange</span>
+        <span class="chai-color-pink chai-text-md chai-font-bold">pink</span>
+        <span class="chai-color-purple chai-text-md chai-font-bold">purple</span>
+        <span class="chai-color-gray chai-text-md chai-font-bold">gray</span>
+        <span class="chai-color-muted chai-text-md chai-font-bold">muted</span>
+        <span class="chai-color-white chai-text-md chai-font-bold">white</span>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Font Sizes</p>
+      <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-2 chai-mb-2 chai-flex chai-flex-col chai-gap-1">
+        <p class="chai-text-xs chai-color-muted chai-font-mono">chai-text-xs — 12px</p>
+        <p class="chai-text-sm chai-color-white chai-font-mono">chai-text-sm — 14px</p>
+        <p class="chai-text-md chai-color-white chai-font-mono">chai-text-md — 18px</p>
+        <p class="chai-text-lg chai-color-white chai-font-syne">chai-text-lg — 24px</p>
+        <p class="chai-text-xl chai-color-yellow chai-font-bold chai-font-syne">chai-text-xl — 32px</p>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Font Weights</p>
+      <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-2 chai-mb-2 chai-flex chai-gap-2 chai-flex-wrap chai-items-center">
+        <span class="chai-color-white chai-text-md chai-font-thin">Thin</span>
+        <span class="chai-color-white chai-text-md chai-font-light">Light</span>
+        <span class="chai-color-white chai-text-md chai-font-normal">Normal</span>
+        <span class="chai-color-white chai-text-md chai-font-medium">Medium</span>
+        <span class="chai-color-white chai-text-md chai-font-semibold">Semibold</span>
+        <span class="chai-color-white chai-text-md chai-font-bold">Bold</span>
+        <span class="chai-color-yellow chai-text-md chai-font-extrabold">Extrabold</span>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Font Families</p>
+      <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-2 chai-mb-2 chai-flex chai-flex-col chai-gap-1">
+        <p class="chai-color-white chai-text-md chai-font-sans">chai-font-sans — Default sans-serif font</p>
+        <p class="chai-color-white chai-text-md chai-font-serif">chai-font-serif — Classic serif font</p>
+        <p class="chai-color-white chai-text-md chai-font-mono">chai-font-mono — Monospace for code</p>
+        <p class="chai-color-yellow chai-text-md chai-font-syne">chai-font-syne — Bold display Syne</p>
+        <p class="chai-color-white chai-text-md chai-font-poppins">chai-font-poppins — Clean Poppins</p>
+        <p class="chai-color-white chai-text-md chai-font-outfit">chai-font-outfit — Modern Outfit</p>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Flexbox</p>
+      <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-2 chai-mb-2 chai-flex chai-flex-col chai-gap-2">
+
+        <p class="chai-text-xs chai-color-muted chai-font-mono">chai-flex + chai-flex-row + chai-gap-1</p>
+        <div class="chai-flex chai-flex-row chai-gap-1">
+          <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">Item 1</span>
+          <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">Item 2</span>
+          <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">Item 3</span>
+        </div>
+
+        <p class="chai-text-xs chai-color-muted chai-font-mono">chai-flex + chai-justify-between</p>
+        <div class="chai-flex chai-justify-between">
+          <span class="chai-bg-purple chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">Left</span>
+          <span class="chai-bg-purple chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">Center</span>
+          <span class="chai-bg-purple chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">Right</span>
+        </div>
+
+        <p class="chai-text-xs chai-color-muted chai-font-mono">chai-flex + chai-justify-center + chai-items-center</p>
+        <div class="chai-flex chai-justify-center chai-items-center chai-gap-1">
+          <span class="chai-bg-green chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">A</span>
+          <span class="chai-bg-green chai-color-white chai-px-4 chai-py-2 chai-rounded-md chai-text-xs">B (bada)</span>
+          <span class="chai-bg-green chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs">C</span>
+        </div>
+
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Border Radius</p>
+      <div class="chai-flex chai-gap-2 chai-flex-wrap chai-mb-2 chai-items-center">
+        <span class="chai-bg-gray chai-color-white chai-px-2 chai-py-1 chai-text-xs chai-rounded-none chai-font-mono">rounded-none</span>
+        <span class="chai-bg-gray chai-color-white chai-px-2 chai-py-1 chai-text-xs chai-rounded-sm chai-font-mono">rounded-sm</span>
+        <span class="chai-bg-gray chai-color-white chai-px-2 chai-py-1 chai-text-xs chai-rounded-md chai-font-mono">rounded-md</span>
+        <span class="chai-bg-gray chai-color-white chai-px-2 chai-py-1 chai-text-xs chai-rounded-lg chai-font-mono">rounded-lg</span>
+        <span class="chai-bg-gray chai-color-white chai-px-2 chai-py-1 chai-text-xs chai-rounded-xl chai-font-mono">rounded-xl</span>
+        <span class="chai-bg-yellow chai-color-black chai-px-2 chai-py-1 chai-text-xs chai-rounded-full chai-font-mono">rounded-full</span>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Opacity</p>
+      <div class="chai-flex chai-gap-2 chai-items-center chai-mb-2">
+        <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-opacity-25 chai-font-mono">25%</span>
+        <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-opacity-50 chai-font-mono">50%</span>
+        <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-opacity-75 chai-font-mono">75%</span>
+        <span class="chai-bg-blue chai-color-white chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-opacity-100 chai-font-mono">100%</span>
+      </div>
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-muted chai-mb-1">Shadow</p>
+      <div class="chai-flex chai-gap-2 chai-mb-2">
+        <span class="chai-bg-white chai-color-black chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-shadow chai-font-mono">chai-shadow</span>
+        <span class="chai-bg-white chai-color-black chai-px-2 chai-py-1 chai-rounded-md chai-text-xs chai-shadow-lg chai-font-mono">chai-shadow-lg</span>
+      </div>
+
+    </div>
+
+    <div class="chai-px-4 chai-py-4">
+
+      <p class="chai-text-xs chai-uppercase chai-tracking-wider chai-color-yellow chai-text-center chai-mb-1">Features</p>
+      <h2 class="chai-font-syne chai-font-extrabold chai-text-xl chai-color-white chai-text-center chai-mb-2 chai-leading-tight">
+        Kya kya milta hai?
+      </h2>
+
+      <div class="chai-flex chai-gap-2 chai-flex-wrap">
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-text-lg">🎨</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">140 Utility Classes</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose">Padding, margin, colors, typography, flexbox — sab kuch ek file mein.</p>
+        </div>
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-text-lg">🔤</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">6 Font Families</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose">Sans, serif, mono, Syne, Poppins, Outfit — chai class se seedha lagao.</p>
+        </div>
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-text-lg">📦</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">Zero Setup</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose">Koi npm nahi, koi config nahi. Sirf ek JS file copy karo aur shuru ho jao.</p>
+        </div>
+
+        <div class="chai-bg-black chai-border chai-border-gray chai-rounded-xl chai-p-3 chai-flex chai-flex-col chai-gap-1">
+          <span class="chai-text-lg">⚡</span>
+          <p class="chai-font-bold chai-text-md chai-color-white">Runtime Magic</p>
+          <p class="chai-text-sm chai-color-muted chai-leading-loose">JS runtime pe DOM scan karta hai aur inline styles apply karta hai — koi build step nahi.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="chai-bg-black chai-border chai-border-gray chai-px-4 chai-py-2 chai-flex chai-items-center chai-justify-between chai-mt-2">
+      <p class="chai-text-sm chai-color-muted chai-font-mono">☕ chai<span class="chai-color-yellow">tailwind</span> — Chai piyo, code karo.</p>
+      <p class="chai-text-sm chai-color-yellow chai-font-semibold">Made with ❤️ by Ved</p>
     </div>
 
     <script src="script.js"></script>
+
   </body>
 </html>
