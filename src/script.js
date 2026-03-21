@@ -187,9 +187,11 @@ function applyChaiStyles() {
 }
 
 if (typeof window !== "undefined") {
-  document.addEventListener("DOMContentLoaded", () => {
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", applyChaiStyles);
+  } else {
     applyChaiStyles();
-  });
+  }
 }
 
 export { chaiStyles, applyChaiStyles };
