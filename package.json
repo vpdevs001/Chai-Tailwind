@@ -1,8 +1,10 @@
 {
   "name": "ved-chai-tailwind",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A lightweight utility class engine for vanilla HTML",
   "main": "src/index.js",
+  "module": "src/script.js",
+  "exports": "./src/script.js",
   "keywords": ["css", "utility", "classes", "vanilla"],
   "license": "MIT",
   "scripts": {
