@@ -1,0 +1,21 @@
+{
+  "name": "ved-chai-tailwind",
+  "version": "1.0.0",
+  "description": "A lightweight utility class engine for vanilla HTML",
+  "main": "src/index.js",
+  "keywords": ["css", "utility", "classes", "vanilla"],
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vpdevs001/Chai-Tailwind.git"
+  },
+  "author": "Ved Pandey",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vpdevs001/Chai-Tailwind/issues"
+  },
+  "homepage": "https://github.com/vpdevs001/Chai-Tailwind#readme"
+}

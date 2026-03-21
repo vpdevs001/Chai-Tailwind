@@ -65,7 +65,6 @@ document.addEventListener("DOMContentLoaded", () => {
     "chai-font-bold": { property: "fontWeight", value: "700" },
     "chai-font-extrabold": { property: "fontWeight", value: "800" },
 
-    // ── 6 Font Families (NAYE) ──────────────────────
     "chai-font-sans": { property: "fontFamily", value: "sans-serif" },
     "chai-font-serif": { property: "fontFamily", value: "Georgia, serif" },
     "chai-font-mono": { property: "fontFamily", value: "'DM Mono', monospace" },
